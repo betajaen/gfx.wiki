@@ -1,3 +1,5 @@
+[[images/example-01-cubes.png]]
+
 This refers to the [example-01-cube](https://github.com/bkaradzic/bgfx/blob/master/examples/01-cubes/cubes.cpp) example.
 
 Most of Gfx is helper functions and classes that complement Bgfx, but in the case of drawing where it needs to save state, it does it through a ```gfx::Context``` class.
